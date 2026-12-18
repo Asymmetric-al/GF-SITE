@@ -70,7 +70,7 @@ This guide governs AI-assisted development tooling; it does **not** authorize ad
 ## Key Commands
 
 - `bun run dev` — start Next.js dev server (Turbopack + `/_next/mcp`) on Node.js 24
-- `bun run check` / `bun run fix` — Ultracite lint (`oxlint` + `tsrs` + `@shadcn/lint` + `anti-slop` + `react-doctor`) and format (`oxfmt`)
+- `bun run check` / `bun run fix` — `next typegen` (route types the type-aware rules need) then Ultracite lint (`oxlint` + `tsrs` + `@shadcn/lint` + `anti-slop` + `react-doctor`) and format (`oxfmt`)
 - `bun run check:foundation` — repository invariants check (zero Radix, zero `oxlint-tsgolint`, zero removed skills, `.agents`/`.claude` skill parity, manifest sync, CSS layer & Next.js managed markers)
 - `bun run okf:validate` / `bun run okf:scan` — strict OKF v0.3 conformance validation and progressive-disclosure concept scan for `knowledge/`
 - `bun run verify:brand` — end-to-end brand-kit export and 6-gate verification (Protected Foundations lock, WCAG 2.2 AA/AAA contrast, Playwright PNG/PDF renders, axe-core accessibility, Vale `styles/GF/` on templates, OKF strict conformance, and `brand-kit/manifest.json` SHA-256 checksums)
